@@ -1,0 +1,39 @@
+# Environment files and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+id_rsa*
+id_ed25519*
+secrets.*
+credentials.*
+*_secrets.*
+*_credentials.*
+
+# Python environments and generated files
+.venv/
+venv/
+env/
+ENV/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+.coverage
+htmlcov/
+
+# Build output, dependencies, and logs
+node_modules/
+dist/
+build/
+*.log
+*.sqlite3
+*.db
+
+# Local operating-system files
+.DS_Store
+Thumbs.db
